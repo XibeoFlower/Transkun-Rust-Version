@@ -1,0 +1,27 @@
+[package]
+name = "transkun-rs"
+description = "Transkun V2 piano transcription (audio -> MIDI) in pure Rust, powered by rten"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+readme = "README.md"
+rust-version = "1.88"
+
+[lib]
+name = "transkun"
+path = "src/lib.rs"
+
+[[bin]]
+name = "transkun"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+midly = "0.5"
+rten = { version = "0.28", features = ["fft"] }
+rten-tensor = "0.28"
+symphonium = { version = "0.13", features = ["mp3"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"

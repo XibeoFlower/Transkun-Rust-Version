@@ -1,0 +1,23 @@
+# Only needed to (re)create models/transkun_v2.onnx, not to run the Rust crate.
+# Tested with Python 3.13, torch 2.15, onnx 1.23, onnxscript 0.7, onnxruntime 1.29, transkun 2.0.1
+torch>=2.5
+torchaudio
+onnx
+onnxscript
+onnxruntime
+transkun==2.0.1
+# transkun imports these at module level (only `transcribe` CLI needs pydub; Python >= 3.13 lacks `audioop`)
+ncls
+pretty-midi
+scipy
+mir-eval
+pydub
+tqdm
+moduleconf
+soxr
+sox
+seaborn
+matplotlib
+torch-optimizer
+tensorboard
+setuptools
